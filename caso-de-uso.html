@@ -1,0 +1,135 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Casos de Uso | Lumie</title>
+
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+
+    mermaid.initialize({
+      startOnLoad: true,
+      theme: 'base',
+      themeVariables: {
+        primaryColor: '#d9c0ee',
+        primaryTextColor: '#302044',
+        primaryBorderColor: '#6f4bb8',
+        lineColor: '#7b5cc4',
+        fontFamily: 'Arial'
+      }
+    });
+  </script>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 30px 20px;
+      background: #f8f5fc;
+      color: #302044;
+      font-family: Arial, sans-serif;
+    }
+
+    header {
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    h1 {
+      color: #6f4bb8;
+    }
+
+    .diagrama {
+      max-width: 1200px;
+      margin: 30px auto;
+      padding: 25px;
+      background: white;
+      border: 1px solid #e5d9f2;
+      border-radius: 14px;
+      overflow: auto;
+    }
+
+    .mermaid {
+      min-width: 800px;
+      text-align: center;
+    }
+
+    .voltar {
+      color: #6f4bb8;
+      text-decoration: none;
+      font-weight: bold;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Diagramas de Caso de Uso — Lumie</h1>
+
+  <p>
+    Os diagramas de caso de uso representam as interações
+    entre os diferentes usuários e as funcionalidades
+    disponibilizadas pela plataforma Lumie.
+  </p>
+
+  <a class="voltar" href="index.html">← Voltar para a página inicial</a>
+</header>
+
+<main class="diagrama">
+
+  <h2>1. Caso de Uso — Estudante</h2>
+
+  <p>
+    Representa as funcionalidades disponíveis ao estudante
+    durante sua utilização da plataforma Lumie.
+  </p>
+
+  <pre class="mermaid">
+flowchart LR
+    E[Estudante]
+
+    subgraph LUMIE["Sistema Lumie"]
+      direction TB
+      UC1([Criar conta])
+      UC2([Realizar login])
+      UC3([Editar perfil])
+      UC4([Registrar dificuldades])
+      UC5([Consultar estratégias de estudo])
+      UC6([Salvar estratégias favoritas])
+      UC7([Realizar missões])
+      UC8([Registrar sessões de foco])
+      UC9([Escrever reflexões])
+      UC10([Definir metas de estudo])
+      UC11([Acompanhar progresso])
+      UC12([Consultar notificações])
+    end
+
+    E --- UC1
+    E --- UC2
+    E --- UC3
+    E --- UC4
+    E --- UC5
+    E --- UC6
+    E --- UC7
+    E --- UC8
+    E --- UC9
+    E --- UC10
+    E --- UC11
+    E --- UC12
+
+    classDef ator fill:#d9c0ee,stroke:#6f4bb8,color:#302044
+    classDef caso fill:#f8f5fc,stroke:#7b5cc4,color:#302044
+    class E ator
+    class UC1,UC2,UC3,UC4,UC5,UC6,UC7,UC8,UC9,UC10,UC11,UC12 caso
+  </pre>
+
+</main>
+
+</body>
+</html>
