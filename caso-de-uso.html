@@ -128,6 +128,44 @@ flowchart LR
     class E ator
     class UC1,UC2,UC3,UC4,UC5,UC6,UC7,UC8,UC9,UC10,UC11,UC12 caso
   </pre>
+    <h2>2. Caso de Uso — Profissional/Psicólogo</h2>
+
+  <p>
+    Representa as funcionalidades disponíveis ao profissional
+    para consultar informações gerais sobre as dificuldades
+    dos estudantes e compartilhar estratégias de estudo.
+  </p>
+
+  <pre class="mermaid">
+flowchart LR
+    P[Profissional / Psicólogo]
+
+    subgraph LUMIE["Sistema Lumie"]
+      direction TB
+      UC1([Realizar login])
+      UC2([Acessar dashboard])
+      UC3([Visualizar dificuldades recorrentes])
+      UC4([Consultar dados gerais dos estudantes])
+      UC5([Cadastrar estratégias de estudo])
+      UC6([Publicar dicas])
+      UC7([Publicar modelos de estudo])
+      UC8([Consultar estratégias publicadas])
+    end
+
+    P --- UC1
+    P --- UC2
+    P --- UC3
+    P --- UC4
+    P --- UC5
+    P --- UC6
+    P --- UC7
+    P --- UC8
+
+    classDef ator fill:#d9c0ee,stroke:#6f4bb8,color:#302044
+    classDef caso fill:#f8f5fc,stroke:#7b5cc4,color:#302044
+    class P ator
+    class UC1,UC2,UC3,UC4,UC5,UC6,UC7,UC8 caso
+  </pre>
 
 </main>
 
