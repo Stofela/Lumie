@@ -67,3 +67,155 @@ footer a{color:var(--lua)}
 .diferencial strong{color:var(--lua)}
 .caixa{border:1px dashed var(--violeta);border-radius:12px;padding:1rem 1.25rem;max-width:44rem;margin-top:1rem}
 .hero .finalidade{font-size:1.2rem;font-weight:700;color:#fff;max-width:36rem;margin:0 0 .75rem}
+
+/* OBJETIVOS DE DESENVOLVIMENTO SUSTENTÁVEL */
+
+.ods {
+  background: linear-gradient(
+    180deg,
+    rgba(91, 63, 181, 0.08),
+    rgba(91, 63, 181, 0.025)
+  );
+}
+
+.ods-cabecalho {
+  max-width: 48rem;
+  margin: 0 auto 2rem;
+  text-align: center;
+}
+
+.ods-sobretitulo {
+  display: inline-block;
+  color: var(--violeta);
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 0.65rem;
+}
+
+.ods-cabecalho h2 {
+  margin-bottom: 0.85rem;
+}
+
+.ods-cabecalho p {
+  color: var(--suave);
+}
+
+.ods-cartoes {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+  margin-top: 2rem;
+}
+
+.ods-cartao {
+  display: flex;
+  gap: 1.1rem;
+  align-items: flex-start;
+  padding: 1.5rem;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.78);
+  border: 1px solid var(--linha);
+  box-shadow: 0 8px 24px rgba(33, 17, 63, 0.06);
+}
+
+.ods-3 {
+  border-top: 5px solid #4c9f38;
+}
+
+.ods-4 {
+  border-top: 5px solid #c5192d;
+}
+
+.ods-numero {
+  flex: 0 0 3.5rem;
+  height: 3.5rem;
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+  color: white;
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.ods-3 .ods-numero {
+  background: #4c9f38;
+}
+
+.ods-4 .ods-numero {
+  background: #c5192d;
+}
+
+.ods-conteudo {
+  min-width: 0;
+}
+
+.ods-etiqueta {
+  font-size: 0.75rem;
+  font-weight: 800;
+  color: var(--suave);
+}
+
+.ods-conteudo h3 {
+  font-size: 1.35rem;
+  margin: 0.2rem 0 0.7rem;
+  color: var(--texto);
+}
+
+.ods-conteudo p {
+  font-size: 0.94rem;
+  line-height: 1.65;
+  color: var(--suave);
+}
+
+.ods-meta {
+  padding-top: 0.7rem;
+  border-top: 1px solid var(--linha);
+  font-size: 0.87rem;
+}
+
+.ods-meta strong {
+  color: var(--texto);
+}
+
+.ods-nota {
+  max-width: 52rem;
+  margin: 1.5rem auto 0;
+  padding: 1rem 1.2rem;
+  border-left: 4px solid var(--violeta);
+  background: rgba(91, 63, 181, 0.07);
+  border-radius: 0 10px 10px 0;
+  color: var(--suave);
+  font-size: 0.92rem;
+}
+
+.ods-fonte {
+  text-align: center;
+  color: var(--suave);
+  font-size: 0.85rem;
+  margin-top: 1.25rem;
+}
+
+.ods-fonte a {
+  font-weight: 700;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 760px) {
+  .ods-cartoes {
+    grid-template-columns: 1fr;
+  }
+
+  .ods-cartao {
+    padding: 1.2rem;
+    gap: 0.85rem;
+  }
+
+  .ods-numero {
+    flex-basis: 3rem;
+    height: 3rem;
+    font-size: 1.7rem;
+  }
+}
