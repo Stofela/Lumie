@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DER | Lumiê</title>
+
+    <link rel="stylesheet" href="estilo.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.min.js"></script>
+
+    <style>
+        .der-container {
+            max-width: 1200px;
+            margin: 50px auto;
+            padding: 30px;
+        }
+
+        .der-container h1 {
+            color: #6f4bb8;
+            text-align: center;
+        }
+
+        .der-container p {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        .der-diagrama {
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+            overflow-x: auto;
+            box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+        }
+
+        .voltar {
+            display: inline-block;
+            margin-bottom: 25px;
+            color: #6f4bb8;
+            text-decoration: none;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <main class="der-container">
+
+        <a href="index.html" class="voltar">← Voltar ao início</a>
+
+        <h1>Diagrama Entidade-Relacionamento</h1>
+
+        <p>
+            Conheça a estrutura de dados e os relacionamentos
+            entre as entidades da plataforma Lumiê.
+        </p>
+
+        <section class="der-diagrama">
+            <pre class="mermaid">
+erDiagram
+    PERFIS_ACESSO ||--o{ USUARIOS : define
+    USUARIOS ||--o| ESTUDANTES : possui
+    USUARIOS ||--o| PROFISSIONAIS : possui
+    ESTUDANTES ||--o{ REGISTROS_DIFICULDADES : informa
+    CATEGORIAS_DIFICULDADES ||--o{ REGISTROS_DIFICULDADES : classifica
+
+    CATEGORIAS_MISSOES ||--o{ MISSOES : organiza
+    MISSOES ||--o{ ESTUDANTE_MISSOES : compoe
+    ESTUDANTES ||--o{ ESTUDANTE_MISSOES : realiza
+    ESTUDANTES ||--o{ SESSOES_FOCO : registra
+    ESTUDANTES ||--o{ REFLEXOES : escreve
+    ESTUDANTES ||--o{ METAS_ESTUDO : define
+    METAS_ESTUDO ||--o{ PROGRESSO_METAS : acompanha
+
+    CATEGORIAS_ESTRATEGIAS ||--o{ ESTRATEGIAS : classifica
+    ESTRATEGIAS ||--o{ PUBLICACOES_ESTRATEGIAS : possui
+    PROFISSIONAIS ||--o{ PUBLICACOES_ESTRATEGIAS : publica
+    ESTUDANTES ||--o{ FAVORITOS_ESTRATEGIAS : salva
+    ESTRATEGIAS ||--o{ FAVORITOS_ESTRATEGIAS : recebe
+    ESTUDANTES ||--o{ FEEDBACK_ESTRATEGIAS : envia
+    ESTRATEGIAS ||--o{ FEEDBACK_ESTRATEGIAS : recebe
+
+    USUARIOS ||--o{ NOTIFICACOES : recebe
+    USUARIOS ||--o| PREFERENCIAS_USUARIO : configura
+            </pre>
+        </section>
+
+    </main>
+
+    <script>
+        mermaid.initialize({
+            startOnLoad: true,
+            theme: "default",
+            er: {
+                useMaxWidth: true
+            }
+        });
+    </script>
+
+</body>
+</html>
