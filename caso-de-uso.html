@@ -166,6 +166,48 @@ flowchart LR
     class P ator
     class UC1,UC2,UC3,UC4,UC5,UC6,UC7,UC8 caso
   </pre>
+  
+  <h2>3. Caso de Uso — Funcionalidades Compartilhadas</h2>
+
+  <p>
+    Representa as funcionalidades comuns aos perfis de estudante
+    e profissional durante a utilização da plataforma Lumie.
+  </p>
+
+  <pre class="mermaid">
+flowchart LR
+    E[Estudante]
+    P[Profissional / Psicólogo]
+
+    subgraph LUMIE["Sistema Lumie"]
+      direction TB
+      UC1([Realizar login])
+      UC2([Acessar perfil])
+      UC3([Editar dados pessoais])
+      UC4([Consultar notificações])
+      UC5([Configurar preferências])
+      UC6([Encerrar sessão])
+    end
+
+    E --- UC1
+    E --- UC2
+    E --- UC3
+    E --- UC4
+    E --- UC5
+    E --- UC6
+
+    P --- UC1
+    P --- UC2
+    P --- UC3
+    P --- UC4
+    P --- UC5
+    P --- UC6
+
+    classDef ator fill:#d9c0ee,stroke:#6f4bb8,color:#302044
+    classDef caso fill:#f8f5fc,stroke:#7b5cc4,color:#302044
+    class E,P ator
+    class UC1,UC2,UC3,UC4,UC5,UC6 caso
+  </pre>
 
 </main>
 
